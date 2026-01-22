@@ -9,7 +9,7 @@ const app = express();
 // CORS Configuration - MUST be first
 const corsOptions = {
   origin: ['http://localhost:3000',
-  'https://task-management-system-frontend-ecru-xi.vercel.app/'
+  'https://task-management-system-frontend-ecru-xi.vercel.app'
   ],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
